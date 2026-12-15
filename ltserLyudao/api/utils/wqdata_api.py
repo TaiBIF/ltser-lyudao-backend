@@ -2,28 +2,112 @@ from django.conf import settings
 import requests
 from datetime import datetime
 import pytz
-import numpy as np
+import math
+import re
 
 # API 認證資訊
 API_CONFIG = {
-    "APIKey": settings.WQDATA_API_KEY,
+    "APIKey": getattr(settings, "WQDATA_API_KEY", None),
 }
 
-# 查詢條件
-QUERY_PARAMS = {
-    "GG": {
-        "site": 3964,
-        "params": {
-            "parameterIds": "100416,100415,100414,100418,100417,100333,100340,100335,100337,100336,100352,100353,100358,100359,100364,100365,100370,100371,100376,100377,100382,100383,100389,100394,100395,100400,100401,100406,100407,100438"
-        },
-    },
-    "GW": {
-        "site": 3965,
-        "params": {
-            "parameterIds": "100543,100542,100541,100545,100544,100460,100467,100462,100464,100463,100479,100480,100485,100486,100491,100492,100497,100503,100504,100509,100510,100515,100516,100516,100521,100527,100528,100533,100534,100565"
-        },
-    },
+# Confirmed A6S02 parameter IDs; stable names keep cards working after renames.
+SOUTH_PARAMETER_NAMES = {
+    '134821': 'Air Temperature',
+    '134820': 'Corrected Wind Speed',
+    '134819': 'Corrected Wind Direction',
+    '134844': 'Precipitation Total',
+    '134823': 'Barometric Pressure',
+    '134822': 'Relative Humidity',
+    '134729': 'EXO Temperature',
+    '134736': 'ODO',
+    '134733': 'pH',
+    '134731': 'Sp Cond',
+    '134732': 'Salinity',
+    '134749': 'Vel.E (Cell 1)',
+    '134750': 'Vel.N (Cell 1)',
+    '134755': 'Vel.E (Cell 2)',
+    '134756': 'Vel.N (Cell 2)',
+    '134761': 'Vel.E (Cell 3)',
+    '134762': 'Vel.N (Cell 3)',
+    '134767': 'Vel.E (Cell 4)',
+    '134768': 'Vel.N (Cell 4)',
+    '134773': 'Vel.E (Cell 5)',
+    '134774': 'Vel.N (Cell 5)',
+    '134779': 'Vel.E (Cell 6)',
+    '134780': 'Vel.N (Cell 6)',
+    '134785': 'Vel.E (Cell 7)',
+    '134786': 'Vel.N (Cell 7)',
+    '134791': 'Vel.E (Cell 8)',
+    '134792': 'Vel.N (Cell 8)',
+    '134797': 'Vel.E (Cell 9)',
+    '134798': 'Vel.N (Cell 9)',
+    '134803': 'Vel.E (Cell 10)',
+    '134804': 'Vel.N (Cell 10)',
 }
+
+# Confirmed A6S01 parameter IDs from the supplied 5378 metadata.
+NORTH_PARAMETER_NAMES = {
+    '141886': 'Air Temperature',
+    '141885': 'Corrected Wind Speed',
+    '141884': 'Corrected Wind Direction',
+    '141909': 'Precipitation Total',
+    '141888': 'Barometric Pressure',
+    '141887': 'Relative Humidity',
+    '141794': 'EXO Temperature',
+    '141801': 'ODO',
+    '141798': 'pH',
+    '141796': 'Sp Cond',
+    '141797': 'Salinity',
+    '141814': 'Vel.E (Cell 1)',
+    '141815': 'Vel.N (Cell 1)',
+    '141820': 'Vel.E (Cell 2)',
+    '141821': 'Vel.N (Cell 2)',
+    '141826': 'Vel.E (Cell 3)',
+    '141827': 'Vel.N (Cell 3)',
+    '141832': 'Vel.E (Cell 4)',
+    '141833': 'Vel.N (Cell 4)',
+    '141838': 'Vel.E (Cell 5)',
+    '141839': 'Vel.N (Cell 5)',
+    '141844': 'Vel.E (Cell 6)',
+    '141845': 'Vel.N (Cell 6)',
+    '141850': 'Vel.E (Cell 7)',
+    '141851': 'Vel.N (Cell 7)',
+    '141856': 'Vel.E (Cell 8)',
+    '141857': 'Vel.N (Cell 8)',
+    '141862': 'Vel.E (Cell 9)',
+    '141863': 'Vel.N (Cell 9)',
+    '141868': 'Vel.E (Cell 10)',
+    '141869': 'Vel.N (Cell 10)',
+}
+
+PARAMETER_NAMES_BY_LOCATION = {"GG": NORTH_PARAMETER_NAMES, "GW": SOUTH_PARAMETER_NAMES}
+
+QUERY_PARAMS = {
+    "GG": {"site": 5378, "params": {"parameterIds": ",".join(NORTH_PARAMETER_NAMES)}},
+    "GW": {"site": 5084, "params": {"parameterIds": ",".join(SOUTH_PARAMETER_NAMES)}},
+}
+
+# Keep historical database location IDs; accept the current site codes too.
+BUOY_STATIONS = {
+    "GG": {"site_code": "A6S01", "name_zh": "北側公館浮標", "name_en": "North Gongguan buoy"},
+    "GW": {"site_code": "A6S02", "name_zh": "南側龜灣浮標", "name_en": "South Gueiwan buoy"},
+}
+
+
+def resolve_buoy_location(location):
+    candidate = str(location or "").strip().upper()
+    if candidate in BUOY_STATIONS:
+        return candidate
+    return next((key for key, station in BUOY_STATIONS.items()
+                 if station["site_code"] == candidate), None)
+
+
+class WQDataError(Exception):
+    def __init__(self, code, http_status=502):
+        self.code = code
+        self.http_status = http_status
+        super().__init__(code)
+
 
 WIND_DIRECTIONS_16 = [
     ("北", "N"),
@@ -59,21 +143,24 @@ LAYER_MAP = {
 
 
 def get_latest_device_data(device_id, api_key, query_params=None):
-    """查詢指定設備的最新參數資料"""
-    url = (
-        f"https://www.wqdatalive.com/api/v1/devices/{device_id}/parameters/data/latest"
-    )
-    params = {"apiKey": api_key}
-    if query_params:
-        params.update(query_params)
-
+    """Fetch latest parameters without exposing credentials in errors."""
+    if not api_key or not str(api_key).strip():
+        raise WQDataError("not_configured", 503)
+    url = f"https://www.wqdatalive.com/api/v1/devices/{device_id}/parameters/data/latest"
+    params = {"apiKey": api_key, **(query_params or {})}
     try:
-        response = requests.get(url, params=params)
+        response = requests.get(url, params=params, timeout=(5, 20))
+        if response.status_code in (401, 403):
+            raise WQDataError("upstream_unauthorized")
         response.raise_for_status()
-        json_data = response.json()
-        return json_data.get("data", [])
-    except requests.exceptions.RequestException as e:
-        return {"error": str(e)}
+        payload = response.json()
+    except requests.Timeout as exc:
+        raise WQDataError("upstream_timeout", 504) from exc
+    except (requests.RequestException, ValueError) as exc:
+        raise WQDataError("upstream_unavailable") from exc
+    if not isinstance(payload, dict) or not isinstance(payload.get("data"), list):
+        raise WQDataError("invalid_response")
+    return payload["data"]
 
 
 def degrees_to_16_wind_direction_label(degrees):
@@ -86,82 +173,89 @@ def calculate_beaufort_scale(v_ms):
     """用風速計算蒲福風級"""
     try:
         v = float(v_ms)
-        if v < 0:
+        if not math.isfinite(v) or v < 0:
             return None
         return str(int(round((v / 0.836) ** (2 / 3))))
     except (TypeError, ValueError):
         return None
 
 
-def transform_device_data(data_list):
-    """將 API 回傳資料轉換成字典，時間轉成東八區"""
+CARD_NAMES = [
+    "Air Temperature", "Corrected Wind Speed", "Corrected Wind Direction",
+    "Precipitation Total", "Barometric Pressure", "Relative Humidity",
+    "EXO Temperature", "ODO", "pH", "Sp Cond", "Salinity",
+]
+CANONICAL_NAMES = {name.casefold(): name for name in CARD_NAMES + [
+    f"Vel.{direction} (Cell {cell})" for direction in ("E", "N") for cell in range(1, 11)
+]}
+
+
+def transform_device_data(data_list, parameter_names=None):
+    """Normalize site-name prefixes while preserving existing card field names."""
+    if not isinstance(data_list, list):
+        raise WQDataError("invalid_response")
     result = {}
-    utc = pytz.utc
-    taipei_tz = pytz.timezone("Asia/Taipei")
-
     for item in data_list:
-        name = item.get("name")
-        timestamp_str = item.get("timestamp")
+        if not isinstance(item, dict):
+            continue
+        name = (parameter_names or {}).get(str(item.get("id")), item.get("name"))
+        if not isinstance(name, str):
+            continue
+        name = re.sub(r"^A6S0[12][\s:_-]+", "", name.strip(), flags=re.I)
+        name = re.sub(r"\s+", " ", name)
+        name = CANONICAL_NAMES.get(name.casefold(), name)
+        if not name:
+            continue
         value = item.get("value")
-
-        # 轉換時間字串成 datetime，再轉成東八區
         try:
-            dt_utc = utc.localize(datetime.strptime(timestamp_str, "%Y-%m-%d %H:%M:%S"))
-            dt_taipei = dt_utc.astimezone(taipei_tz)
-            timestamp_local = dt_taipei.strftime("%Y-%m-%d %H:%M:%S")
-        except Exception as e:
-            timestamp_local = None
-
-        entry = {"timestamp": timestamp_local, "value": value}
-
-        # 轉換風向角度，存在 direction 中
-        if name == "Corrected Wind Direction":
-            direction_label = degrees_to_16_wind_direction_label(float(value))
-            entry["direction"] = direction_label
-
+            number = float(value)
+            if isinstance(value, bool) or not math.isfinite(number) or number == -100000:
+                value = None
+        except (ValueError, TypeError):
+            value = None
+        timestamp_local = None
+        try:
+            observed = datetime.fromisoformat(str(item.get("timestamp")).replace("Z", "+00:00"))
+            if observed.tzinfo is None:
+                observed = pytz.utc.localize(observed)
+            timestamp_local = observed.astimezone(pytz.timezone("Asia/Taipei")).strftime("%Y-%m-%d %H:%M:%S")
+        except (ValueError, TypeError):
+            pass
+        entry = {"timestamp": timestamp_local, "value": value, "unit": item.get("unit", "")}
+        if name == "Corrected Wind Direction" and value is not None:
+            entry["direction"] = degrees_to_16_wind_direction_label(value)
         if name == "Corrected Wind Speed":
-            b = calculate_beaufort_scale(value)
-            result["Beaufort Scale"] = {"timestamp": timestamp_local, "value": b}
-
+            result["Beaufort Scale"] = {
+                "timestamp": timestamp_local, "value": calculate_beaufort_scale(value)}
         result[name] = entry
     return result
 
 
 def calcaulate_current_speed_and_direction(data_dict):
-    """用東、北分量計算流速、流向，並直接合併進 data_dict 中"""
-    for i in range(1, 11):
-        vel_e_key = f"Vel.E (Cell {i})"
-        vel_n_key = f"Vel.N (Cell {i})"
-        new_key = LAYER_MAP.get(i)
-
-        if vel_e_key in data_dict and vel_n_key in data_dict:
-            try:
-                vel_e = float(data_dict[vel_e_key]["value"])
-                vel_n = float(data_dict[vel_n_key]["value"])
-                timestamp = data_dict[vel_e_key]["timestamp"]
-
-                # 計算流速（m/s）
-                speed = float(np.sqrt(vel_e**2 + vel_n**2)) / 1000
-
-                # 計算流速（節）
-                speed_knot = speed * 1.94384
-
-                # 計算流向角度
-                direction_degree = float(
-                    (np.degrees(np.arctan2(vel_e, vel_n)) + 360) % 360
-                )
-
-                # 轉換為 16 方位
-                direction = degrees_to_16_wind_direction_label(direction_degree)
-
-                # 合併進原始字典
-                data_dict[new_key] = {
-                    "speed": float(round(speed, 2)),
-                    "speed_knot": float(round(speed_knot, 2)),
-                    "direction_degrees": float(round(direction_degree, 1)),
-                    "direction": direction,
-                    "timestamp": timestamp,
-                }
-            except Exception as e:
-                data_dict[new_key] = {"error": str(e)}
+    """Calculate only valid E/N pairs; honor supplied velocity units."""
+    for cell, layer in LAYER_MAP.items():
+        east = data_dict.get(f"Vel.E (Cell {cell})")
+        north = data_dict.get(f"Vel.N (Cell {cell})")
+        if not east or not north:
+            continue
+        try:
+            def velocity(reading):
+                value = float(reading["value"])
+                if not math.isfinite(value) or value == -100000:
+                    raise ValueError("invalid velocity")
+                unit = str(reading.get("unit") or "mm/s").replace("\\/", "/").casefold()
+                if unit not in ("mm/s", "m/s"):
+                    raise ValueError("unsupported velocity unit")
+                return value / (1000 if unit == "mm/s" else 1)
+            vel_e, vel_n = velocity(east), velocity(north)
+            speed = math.hypot(vel_e, vel_n)
+            degrees = (math.degrees(math.atan2(vel_e, vel_n)) + 360) % 360
+            data_dict[layer] = {
+                "speed": round(speed, 2), "speed_knot": round(speed * 1.94384, 2),
+                "direction_degrees": round(degrees, 1),
+                "direction": degrees_to_16_wind_direction_label(degrees),
+                "timestamp": east.get("timestamp"),
+            }
+        except (ValueError, TypeError, KeyError):
+            continue
     return data_dict

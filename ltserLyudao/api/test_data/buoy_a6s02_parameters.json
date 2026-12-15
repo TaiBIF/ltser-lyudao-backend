@@ -1,0 +1,1374 @@
+{
+  "parameters": [
+    {
+      "id": 134712,
+      "name": "Processor Power",
+      "visible": false,
+      "unit": "V",
+      "precision": 1,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134713,
+      "name": "RTC Power",
+      "visible": false,
+      "unit": "V",
+      "precision": 1,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134714,
+      "name": "Primary Power",
+      "visible": true,
+      "unit": "V",
+      "precision": 1,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134715,
+      "name": "Secondary Power",
+      "visible": false,
+      "unit": "V",
+      "precision": 1,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134716,
+      "name": "Sensor Power",
+      "visible": false,
+      "unit": "V",
+      "precision": 1,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134717,
+      "name": "Total System Current",
+      "visible": false,
+      "unit": "mA",
+      "precision": 1,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134718,
+      "name": "Sensor Current",
+      "visible": false,
+      "unit": "mA",
+      "precision": 1,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134719,
+      "name": "Internal Pressure",
+      "visible": false,
+      "unit": "mBar",
+      "precision": 1,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134720,
+      "name": "Internal Temperature",
+      "visible": false,
+      "unit": "C",
+      "precision": 2,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134721,
+      "name": "Internal Humidity",
+      "visible": true,
+      "unit": "%",
+      "precision": 1,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134722,
+      "name": "Cell Signal Strength",
+      "visible": true,
+      "unit": "dB",
+      "precision": 0,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134723,
+      "name": "Cell Status",
+      "visible": true,
+      "unit": "",
+      "precision": 0,
+      "sensor": "X2 Meta Parameters",
+      "sensorUID": 1,
+      "isCalculated": false
+    },
+    {
+      "id": 134724,
+      "name": "Underwater mv",
+      "visible": false,
+      "unit": "mV",
+      "precision": 2,
+      "sensor": "mv-485 Adapter",
+      "sensorUID": 2,
+      "isCalculated": false
+    },
+    {
+      "id": 134725,
+      "name": "Underwater PAR",
+      "visible": true,
+      "unit": "umol/m2/s",
+      "precision": 0,
+      "sensor": "mv-485 Adapter",
+      "sensorUID": 2,
+      "isCalculated": false
+    },
+    {
+      "id": 134726,
+      "name": "Terrestrial mv",
+      "visible": false,
+      "unit": "mV",
+      "precision": 2,
+      "sensor": "mv-485 Adapter",
+      "sensorUID": 3,
+      "isCalculated": false
+    },
+    {
+      "id": 134727,
+      "name": "Terrestrial PAR",
+      "visible": true,
+      "unit": "umol/m2/s",
+      "precision": 0,
+      "sensor": "mv-485 Adapter",
+      "sensorUID": 3,
+      "isCalculated": false
+    },
+    {
+      "id": 134728,
+      "name": "Depth",
+      "visible": true,
+      "unit": "m",
+      "precision": 3,
+      "sensor": "EXO1",
+      "sensorUID": 4,
+      "isCalculated": false
+    },
+    {
+      "id": 134729,
+      "name": "EXO Temperature",
+      "visible": true,
+      "unit": "C",
+      "precision": 2,
+      "sensor": "EXO1",
+      "sensorUID": 4,
+      "isCalculated": false
+    },
+    {
+      "id": 134730,
+      "name": "Conductivity",
+      "visible": false,
+      "unit": "mS/cm",
+      "precision": 3,
+      "sensor": "EXO1",
+      "sensorUID": 4,
+      "isCalculated": false
+    },
+    {
+      "id": 134731,
+      "name": "Sp Cond",
+      "visible": true,
+      "unit": "mS/cm",
+      "precision": 3,
+      "sensor": "EXO1",
+      "sensorUID": 4,
+      "isCalculated": false
+    },
+    {
+      "id": 134732,
+      "name": "Salinity",
+      "visible": true,
+      "unit": "PPT",
+      "precision": 2,
+      "sensor": "EXO1",
+      "sensorUID": 4,
+      "isCalculated": false
+    },
+    {
+      "id": 134733,
+      "name": "pH",
+      "visible": true,
+      "unit": "",
+      "precision": 2,
+      "sensor": "EXO1",
+      "sensorUID": 4,
+      "isCalculated": false
+    },
+    {
+      "id": 134734,
+      "name": "pH mV",
+      "visible": false,
+      "unit": "",
+      "precision": 1,
+      "sensor": "EXO1",
+      "sensorUID": 4,
+      "isCalculated": false
+    },
+    {
+      "id": 134735,
+      "name": "ODOSat",
+      "visible": true,
+      "unit": "%",
+      "precision": 1,
+      "sensor": "EXO1",
+      "sensorUID": 4,
+      "isCalculated": false
+    },
+    {
+      "id": 134736,
+      "name": "ODO",
+      "visible": true,
+      "unit": "mg/L",
+      "precision": 2,
+      "sensor": "EXO1",
+      "sensorUID": 4,
+      "isCalculated": false
+    },
+    {
+      "id": 134737,
+      "name": "Wiper Pos",
+      "visible": false,
+      "unit": "V",
+      "precision": 3,
+      "sensor": "EXO1",
+      "sensorUID": 4,
+      "isCalculated": false
+    },
+    {
+      "id": 134738,
+      "name": "Cable Pwr",
+      "visible": false,
+      "unit": "V",
+      "precision": 1,
+      "sensor": "EXO1",
+      "sensorUID": 4,
+      "isCalculated": false
+    },
+    {
+      "id": 134739,
+      "name": "Error Code",
+      "visible": false,
+      "unit": "",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134740,
+      "name": "Battery",
+      "visible": false,
+      "unit": "V",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134741,
+      "name": "Flow Accumulation",
+      "visible": false,
+      "unit": "ft3",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": true
+    },
+    {
+      "id": 134742,
+      "name": "Sound Speed",
+      "visible": false,
+      "unit": "m/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134743,
+      "name": "Heading",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134744,
+      "name": "Pitch",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134745,
+      "name": "Roll",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134746,
+      "name": "Pressure",
+      "visible": false,
+      "unit": "dbar",
+      "precision": 4,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134747,
+      "name": "Status",
+      "visible": false,
+      "unit": "",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134748,
+      "name": "Aquadopp Temperature",
+      "visible": true,
+      "unit": "C",
+      "precision": 2,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134749,
+      "name": "Vel.E (Cell 1)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134750,
+      "name": "Vel.N (Cell 1)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134751,
+      "name": "Vel.U (Cell 1)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134752,
+      "name": "Amplitude.x (Cell 1)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134753,
+      "name": "Amplitude.y (Cell 1)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134754,
+      "name": "Amplitude.z (Cell 1)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134755,
+      "name": "Vel.E (Cell 2)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134756,
+      "name": "Vel.N (Cell 2)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134757,
+      "name": "Vel.U (Cell 2)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134758,
+      "name": "Amplitude.x (Cell 2)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134759,
+      "name": "Amplitude.y (Cell 2)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134760,
+      "name": "Amplitude.z (Cell 2)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134761,
+      "name": "Vel.E (Cell 3)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134762,
+      "name": "Vel.N (Cell 3)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134763,
+      "name": "Vel.U (Cell 3)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134764,
+      "name": "Amplitude.x (Cell 3)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134765,
+      "name": "Amplitude.y (Cell 3)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134766,
+      "name": "Amplitude.z (Cell 3)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134767,
+      "name": "Vel.E (Cell 4)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134768,
+      "name": "Vel.N (Cell 4)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134769,
+      "name": "Vel.U (Cell 4)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134770,
+      "name": "Amplitude.x (Cell 4)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134771,
+      "name": "Amplitude.y (Cell 4)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134772,
+      "name": "Amplitude.z (Cell 4)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134773,
+      "name": "Vel.E (Cell 5)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134774,
+      "name": "Vel.N (Cell 5)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134775,
+      "name": "Vel.U (Cell 5)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134776,
+      "name": "Amplitude.x (Cell 5)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134777,
+      "name": "Amplitude.y (Cell 5)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134778,
+      "name": "Amplitude.z (Cell 5)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134779,
+      "name": "Vel.E (Cell 6)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134780,
+      "name": "Vel.N (Cell 6)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134781,
+      "name": "Vel.U (Cell 6)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134782,
+      "name": "Amplitude.x (Cell 6)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134783,
+      "name": "Amplitude.y (Cell 6)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134784,
+      "name": "Amplitude.z (Cell 6)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134785,
+      "name": "Vel.E (Cell 7)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134786,
+      "name": "Vel.N (Cell 7)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134787,
+      "name": "Vel.U (Cell 7)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134788,
+      "name": "Amplitude.x (Cell 7)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134789,
+      "name": "Amplitude.y (Cell 7)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134790,
+      "name": "Amplitude.z (Cell 7)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134791,
+      "name": "Vel.E (Cell 8)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134792,
+      "name": "Vel.N (Cell 8)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134793,
+      "name": "Vel.U (Cell 8)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134794,
+      "name": "Amplitude.x (Cell 8)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134795,
+      "name": "Amplitude.y (Cell 8)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134796,
+      "name": "Amplitude.z (Cell 8)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134797,
+      "name": "Vel.E (Cell 9)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134798,
+      "name": "Vel.N (Cell 9)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134799,
+      "name": "Vel.U (Cell 9)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134800,
+      "name": "Amplitude.x (Cell 9)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134801,
+      "name": "Amplitude.y (Cell 9)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134802,
+      "name": "Amplitude.z (Cell 9)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134803,
+      "name": "Vel.E (Cell 10)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134804,
+      "name": "Vel.N (Cell 10)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134805,
+      "name": "Vel.U (Cell 10)",
+      "visible": true,
+      "unit": "mm/s",
+      "precision": 1,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134806,
+      "name": "Amplitude.x (Cell 10)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134807,
+      "name": "Amplitude.y (Cell 10)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134808,
+      "name": "Amplitude.z (Cell 10)",
+      "visible": false,
+      "unit": "Count",
+      "precision": 0,
+      "sensor": "Aquadopp",
+      "sensorUID": 5,
+      "isCalculated": false
+    },
+    {
+      "id": 134809,
+      "name": "Heading",
+      "visible": true,
+      "unit": "Deg",
+      "precision": 1,
+      "sensor": "SVS-603",
+      "sensorUID": 6,
+      "isCalculated": false
+    },
+    {
+      "id": 134810,
+      "name": "Hs Wave Height",
+      "visible": true,
+      "unit": "m",
+      "precision": 2,
+      "sensor": "SVS-603",
+      "sensorUID": 6,
+      "isCalculated": false
+    },
+    {
+      "id": 134811,
+      "name": "Tp (DPD) Wave Period",
+      "visible": true,
+      "unit": "sec",
+      "precision": 1,
+      "sensor": "SVS-603",
+      "sensorUID": 6,
+      "isCalculated": false
+    },
+    {
+      "id": 134812,
+      "name": "Dominant Wave Direction",
+      "visible": true,
+      "unit": "Deg",
+      "precision": 0,
+      "sensor": "SVS-603",
+      "sensorUID": 6,
+      "isCalculated": false
+    },
+    {
+      "id": 134813,
+      "name": "Mean Wave Direction (MWD)",
+      "visible": true,
+      "unit": "Deg",
+      "precision": 0,
+      "sensor": "SVS-603",
+      "sensorUID": 6,
+      "isCalculated": false
+    },
+    {
+      "id": 134814,
+      "name": "Hmax Wave Height",
+      "visible": true,
+      "unit": "m",
+      "precision": 2,
+      "sensor": "SVS-603",
+      "sensorUID": 6,
+      "isCalculated": false
+    },
+    {
+      "id": 134815,
+      "name": "H10 Wave Height",
+      "visible": true,
+      "unit": "m",
+      "precision": 2,
+      "sensor": "SVS-603",
+      "sensorUID": 6,
+      "isCalculated": false
+    },
+    {
+      "id": 134816,
+      "name": "Sample No",
+      "visible": true,
+      "unit": "",
+      "precision": 0,
+      "sensor": "SVS-603",
+      "sensorUID": 6,
+      "isCalculated": false
+    },
+    {
+      "id": 134817,
+      "name": "Relative Wind Direction",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 0,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134818,
+      "name": "Relative Wind Speed",
+      "visible": false,
+      "unit": "m/s",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134819,
+      "name": "Corrected Wind Direction",
+      "visible": true,
+      "unit": "Deg",
+      "precision": 0,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134820,
+      "name": "Corrected Wind Speed",
+      "visible": true,
+      "unit": "m/s",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134821,
+      "name": "Air Temperature",
+      "visible": true,
+      "unit": "C",
+      "precision": 2,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134822,
+      "name": "Relative Humidity",
+      "visible": true,
+      "unit": "%",
+      "precision": 0,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134823,
+      "name": "Barometric Pressure",
+      "visible": true,
+      "unit": "hPa",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134824,
+      "name": "Precipitation Intensity",
+      "visible": true,
+      "unit": "mm/hr",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134825,
+      "name": "Tilt X",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134826,
+      "name": "Tilt Y",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134827,
+      "name": "Z Orientation",
+      "visible": false,
+      "unit": "",
+      "precision": 2,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134828,
+      "name": "Battery",
+      "visible": false,
+      "unit": "V",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134829,
+      "name": "Flow Accumulation",
+      "visible": false,
+      "unit": "ft3",
+      "precision": 0,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": true
+    },
+    {
+      "id": 134830,
+      "name": "Latitude above decimal point",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 6,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134831,
+      "name": "Latitude above decimal point",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 6,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134832,
+      "name": "Longitude below decimal point ",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 6,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134833,
+      "name": "Longitude below decimal point",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 6,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134834,
+      "name": "Height above Sea Level",
+      "visible": true,
+      "unit": "m",
+      "precision": 3,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134835,
+      "name": "WMO Average Wind Direction",
+      "visible": true,
+      "unit": "Deg",
+      "precision": 0,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134836,
+      "name": "WMO Average Wind Speed",
+      "visible": true,
+      "unit": "m/s",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134837,
+      "name": "WMO Relative Gust Direction",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 0,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134838,
+      "name": "WMO Relative Gust Speed",
+      "visible": false,
+      "unit": "m/s",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134839,
+      "name": "Wind Chill",
+      "visible": false,
+      "unit": "C",
+      "precision": 2,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134840,
+      "name": "Heat Index ",
+      "visible": false,
+      "unit": "C",
+      "precision": 2,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134841,
+      "name": "Air Density",
+      "visible": false,
+      "unit": "kg/m^3",
+      "precision": 2,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134842,
+      "name": "Wet Bulb Temperature",
+      "visible": false,
+      "unit": "C",
+      "precision": 2,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134843,
+      "name": "Dewpoint",
+      "visible": false,
+      "unit": "C",
+      "precision": 2,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134844,
+      "name": "Precipitation Total",
+      "visible": true,
+      "unit": "mm",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134845,
+      "name": "Heading",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134846,
+      "name": "Pitch",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134847,
+      "name": "Roll",
+      "visible": false,
+      "unit": "Deg",
+      "precision": 1,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    },
+    {
+      "id": 134848,
+      "name": "Status",
+      "visible": false,
+      "unit": "",
+      "precision": 2,
+      "sensor": "SDI-12",
+      "sensorUID": 7,
+      "isCalculated": false
+    }
+  ]
+}

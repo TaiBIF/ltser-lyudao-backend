@@ -1,0 +1,636 @@
+{
+  "max_results": false,
+  "message": "OK: Found: 63 results.",
+  "data": [
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "20940384-1",
+      "timestamp": "2026-12-11 01:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 1019.0499785989523,
+      "unit": "mbar",
+      "sensor_measurement_type": "Pressure"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21453893-1",
+      "timestamp": "2026-12-11 01:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 43.52156862745098,
+      "unit": "°",
+      "sensor_measurement_type": "Wind Direction"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21533861-1",
+      "timestamp": "2026-12-11 01:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 0,
+      "unit": "mm",
+      "sensor_measurement_type": "Rain"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21742640-1",
+      "timestamp": "2026-12-11 01:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 508.75,
+      "unit": "uE",
+      "sensor_measurement_type": "PAR"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21797661-1",
+      "timestamp": "2026-12-11 01:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 225.625,
+      "unit": "W/m²",
+      "sensor_measurement_type": "Solar Radiation"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-1",
+      "timestamp": "2026-12-11 01:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 23.77795197566988,
+      "unit": "°C",
+      "sensor_measurement_type": "Temperature"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-2",
+      "timestamp": "2026-12-11 01:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 87.1076523994812,
+      "unit": "%",
+      "sensor_measurement_type": "RH"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-3",
+      "timestamp": "2026-12-11 01:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 21.531603767134552,
+      "unit": "°C",
+      "sensor_measurement_type": "Dew Point"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.200136612021859,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "4676615-1",
+      "timestamp": "2026-12-11 01:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 5.535976454790901,
+      "unit": "m/s",
+      "sensor_measurement_type": "Wind Speed"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "4676615-2",
+      "timestamp": "2026-12-11 01:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 11.071952909581801,
+      "unit": "m/s",
+      "sensor_measurement_type": "Gust Speed"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:05:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.231693989071038,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:10:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.219672131147541,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "20940384-1",
+      "timestamp": "2026-12-11 01:15:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 1018.6499786227942,
+      "unit": "mbar",
+      "sensor_measurement_type": "Pressure"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21453893-1",
+      "timestamp": "2026-12-11 01:15:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 35.09803921568627,
+      "unit": "°",
+      "sensor_measurement_type": "Wind Direction"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21533861-1",
+      "timestamp": "2026-12-11 01:15:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 0,
+      "unit": "mm",
+      "sensor_measurement_type": "Rain"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21742640-1",
+      "timestamp": "2026-12-11 01:15:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 893.75,
+      "unit": "uE",
+      "sensor_measurement_type": "PAR"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21797661-1",
+      "timestamp": "2026-12-11 01:15:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 400.625,
+      "unit": "W/m²",
+      "sensor_measurement_type": "Solar Radiation"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-1",
+      "timestamp": "2026-12-11 01:15:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 24.12111845219482,
+      "unit": "°C",
+      "sensor_measurement_type": "Temperature"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-2",
+      "timestamp": "2026-12-11 01:15:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 85.57564660105287,
+      "unit": "%",
+      "sensor_measurement_type": "RH"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-3",
+      "timestamp": "2026-12-11 01:15:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 21.578444204847237,
+      "unit": "°C",
+      "sensor_measurement_type": "Dew Point"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:15:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.2106557377049185,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "4676615-1",
+      "timestamp": "2026-12-11 01:15:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 5.535976454790901,
+      "unit": "m/s",
+      "sensor_measurement_type": "Wind Speed"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "4676615-2",
+      "timestamp": "2026-12-11 01:15:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 12.078494083180146,
+      "unit": "m/s",
+      "sensor_measurement_type": "Gust Speed"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:20:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.207650273224044,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:25:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.206147540983607,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "20940384-1",
+      "timestamp": "2026-12-11 01:30:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 1018.9499786049128,
+      "unit": "mbar",
+      "sensor_measurement_type": "Pressure"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21453893-1",
+      "timestamp": "2026-12-11 01:30:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 32.29019607843137,
+      "unit": "°",
+      "sensor_measurement_type": "Wind Direction"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21533861-1",
+      "timestamp": "2026-12-11 01:30:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 0,
+      "unit": "mm",
+      "sensor_measurement_type": "Rain"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21742640-1",
+      "timestamp": "2026-12-11 01:30:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 1128.75,
+      "unit": "uE",
+      "sensor_measurement_type": "PAR"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21797661-1",
+      "timestamp": "2026-12-11 01:30:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 496.875,
+      "unit": "W/m²",
+      "sensor_measurement_type": "Solar Radiation"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-1",
+      "timestamp": "2026-12-11 01:30:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 24.185462166543246,
+      "unit": "°C",
+      "sensor_measurement_type": "Temperature"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-2",
+      "timestamp": "2026-12-11 01:30:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 84.20080872816052,
+      "unit": "%",
+      "sensor_measurement_type": "RH"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-3",
+      "timestamp": "2026-12-11 01:30:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 21.376540048493176,
+      "unit": "°C",
+      "sensor_measurement_type": "Dew Point"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:30:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.204644808743169,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "4676615-1",
+      "timestamp": "2026-12-11 01:30:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 6.039247041590073,
+      "unit": "m/s",
+      "sensor_measurement_type": "Wind Speed"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "4676615-2",
+      "timestamp": "2026-12-11 01:30:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 12.078494083180146,
+      "unit": "m/s",
+      "sensor_measurement_type": "Gust Speed"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:35:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.200136612021859,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:40:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.201639344262295,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "20940384-1",
+      "timestamp": "2026-12-11 01:45:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 1019.1499785929918,
+      "unit": "mbar",
+      "sensor_measurement_type": "Pressure"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21453893-1",
+      "timestamp": "2026-12-11 01:45:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 44.92549019607843,
+      "unit": "°",
+      "sensor_measurement_type": "Wind Direction"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21533861-1",
+      "timestamp": "2026-12-11 01:45:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 0,
+      "unit": "mm",
+      "sensor_measurement_type": "Rain"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21742640-1",
+      "timestamp": "2026-12-11 01:45:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 861.25,
+      "unit": "uE",
+      "sensor_measurement_type": "PAR"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21797661-1",
+      "timestamp": "2026-12-11 01:45:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 386.875,
+      "unit": "W/m²",
+      "sensor_measurement_type": "Solar Radiation"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-1",
+      "timestamp": "2026-12-11 01:45:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 24.013878928280775,
+      "unit": "°C",
+      "sensor_measurement_type": "Temperature"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-2",
+      "timestamp": "2026-12-11 01:45:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 85.46883344777599,
+      "unit": "%",
+      "sensor_measurement_type": "RH"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-3",
+      "timestamp": "2026-12-11 01:45:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 21.452701962863806,
+      "unit": "°C",
+      "sensor_measurement_type": "Dew Point"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:45:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.201639344262295,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "4676615-1",
+      "timestamp": "2026-12-11 01:45:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 6.039247041590073,
+      "unit": "m/s",
+      "sensor_measurement_type": "Wind Speed"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "4676615-2",
+      "timestamp": "2026-12-11 01:45:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 12.078494083180146,
+      "unit": "m/s",
+      "sensor_measurement_type": "Gust Speed"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:50:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.200136612021859,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 01:55:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.200136612021859,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "20940384-1",
+      "timestamp": "2026-12-11 02:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 1018.7499786168337,
+      "unit": "mbar",
+      "sensor_measurement_type": "Pressure"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21453893-1",
+      "timestamp": "2026-12-11 02:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 53.34901960784314,
+      "unit": "°",
+      "sensor_measurement_type": "Wind Direction"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21533861-1",
+      "timestamp": "2026-12-11 02:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 0,
+      "unit": "mm",
+      "sensor_measurement_type": "Rain"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21742640-1",
+      "timestamp": "2026-12-11 02:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 811.25,
+      "unit": "uE",
+      "sensor_measurement_type": "PAR"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21797661-1",
+      "timestamp": "2026-12-11 02:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 368.125,
+      "unit": "W/m²",
+      "sensor_measurement_type": "Solar Radiation"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-1",
+      "timestamp": "2026-12-11 02:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 24.357045404805717,
+      "unit": "°C",
+      "sensor_measurement_type": "Temperature"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-2",
+      "timestamp": "2026-12-11 02:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 84.51819638361181,
+      "unit": "%",
+      "sensor_measurement_type": "RH"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "21876911-3",
+      "timestamp": "2026-12-11 02:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 21.606295842075546,
+      "unit": "°C",
+      "sensor_measurement_type": "Dew Point"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "22545217-B",
+      "timestamp": "2026-12-11 02:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 4.200136612021859,
+      "unit": "V",
+      "sensor_measurement_type": "Battery"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "4676615-1",
+      "timestamp": "2026-12-11 02:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 6.039247041590073,
+      "unit": "m/s",
+      "sensor_measurement_type": "Wind Speed"
+    },
+    {
+      "logger_sn": "22545217",
+      "sensor_sn": "4676615-2",
+      "timestamp": "2026-12-11 02:00:00Z",
+      "data_type": "CURRENT",
+      "data_type_id": "1",
+      "value": 14.091576430376838,
+      "unit": "m/s",
+      "sensor_measurement_type": "Gust Speed"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+from .buoy_realtime_views import GetBuoyRealtimeDataAPIView
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from .models import *
@@ -2661,53 +2662,6 @@ class GetBuoyMixedChartAPIView(APIView):
         }
 
         return Response(result)
-
-
-class GetBuoyRealtimeDataAPIView(APIView):
-    def get(self, request):
-        location_id = request.query_params.get("locationID")
-
-        if not location_id:
-            return Response(
-                {"error": "Missing locationID"}, status=status.HTTP_404_NOT_FOUND
-            )
-
-        speed_direction_records = []
-
-        api_response = get_latest_device_data(
-            QUERY_PARAMS[location_id]["site"],
-            API_CONFIG["APIKey"],
-            QUERY_PARAMS[location_id]["params"],
-        )
-        converted_dict = transform_device_data(api_response)
-        calculated_dict = calcaulate_current_speed_and_direction(converted_dict)
-
-        for key, value in calculated_dict.items():
-            try:
-                float_key = float(key)  # 只取層數的內容出來
-                record = {
-                    "layer": float_key,
-                    "speed": value["speed"],
-                    "speed_knot": value["speed_knot"],
-                    "direction_degrees": value["direction_degrees"],
-                    "direction": value["direction"],
-                }
-                speed_direction_records.append(record)
-            except ValueError:
-                continue
-
-        speed_direction_records.sort(key=lambda x: x["layer"])
-
-        return Response(
-            {
-                "currentPage": 1,
-                "recordsPerPage": 10,
-                "totalPages": 1,
-                "totalRecords": 10,
-                "records": speed_direction_records,
-                "all_records": calculated_dict,
-            }
-        )
 
 
 class SyncIptAquaticfaunaEventAPIView(APIView):

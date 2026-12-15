@@ -14,6 +14,7 @@ services:
         depends_on:
             - redis
         environment:
+            - LICOR_API_TOKEN=${LICOR_API_TOKEN:-}
             - DJANGO_SETTINGS_MODULE=ltserLyudao.settings
             - CELERY_BROKER_URL=redis://redis:6379/0
             - CELERY_RESULT_BACKEND=django-db

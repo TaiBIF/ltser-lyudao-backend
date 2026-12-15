@@ -1,4 +1,7 @@
 from django.urls import path
+from .buoy_realtime_views import BuoyRealtimeSitesAPIView
+from .business_views import BusinessStatisticsAPIView
+from .weather_realtime_views import WeatherRealtimeAPIView
 from .views import (
     GetWeatherTimeRangeView,
     GetWeatherDetailView,
@@ -40,6 +43,9 @@ from .views import (
 )
 
 urlpatterns = [
+    path("data/buoy-realtime/sites/", BuoyRealtimeSitesAPIView.as_view(), name="buoy-realtime-sites"),
+    path("data/weather-realtime/", WeatherRealtimeAPIView.as_view(), name="weather-realtime"),
+    path("social_economy/businesses", BusinessStatisticsAPIView.as_view(), name="business-statistics"),
     path(
         "data/time-range/",
         GetWeatherTimeRangeView.as_view(),

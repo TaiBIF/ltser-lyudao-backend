@@ -1177,3 +1177,56 @@ class IptPlantMeasurementOrFactExtension(IptMeasurementOrFactExtensionBaseField)
 
     class Meta:
         db_table = "ipt_plant_measurement_or_fact_extension"
+
+
+class BusinessSurvey(models.Model):
+    year = models.PositiveSmallIntegerField("年度（西元）", unique=True,
+        validators=[MinValueValidator(1900), MaxValueValidator(9999)])
+    is_published = models.BooleanField("發布", default=False)
+    updated_at = models.DateTimeField("更新時間", auto_now=True)
+
+    class Meta:
+        ordering = ["-year"]
+        verbose_name = "產業狀態年度調查"
+        verbose_name_plural = "產業狀態年度調查"
+
+    def __str__(self):
+        return str(self.year)
+
+
+class BusinessCategory(models.Model):
+    name = models.CharField("類別名稱", max_length=100, unique=True)
+    name_en = models.CharField("英文名稱", max_length=150, blank=True)
+    order = models.PositiveSmallIntegerField("排序", default=0)
+
+    class Meta:
+        ordering = ["order", "id"]
+        verbose_name = "產業狀態類別"
+        verbose_name_plural = "產業狀態類別"
+
+    def __str__(self):
+        return self.name
+
+
+class BusinessCount(models.Model):
+    class Village(models.TextChoices):
+        ZHONGLIAO = "zhongliao", "中寮村"
+        GONGGUAN = "gongguan", "公舘村"
+        NANLIAO = "nanliao", "南寮村"
+
+    survey = models.ForeignKey(BusinessSurvey, on_delete=models.CASCADE,
+        related_name="counts", verbose_name="年度調查")
+    village = models.CharField("村別", max_length=20, choices=Village.choices)
+    category = models.ForeignKey(BusinessCategory, on_delete=models.PROTECT,
+        verbose_name="產業類別")
+    count = models.PositiveIntegerField("店家數", validators=[MinValueValidator(0)])
+
+    class Meta:
+        ordering = ["village", "category__order", "category_id"]
+        constraints = [models.UniqueConstraint(fields=["survey", "village", "category"],
+            name="unique_business_count")]
+        verbose_name = "村別店家數"
+        verbose_name_plural = "村別店家數"
+
+    def __str__(self):
+        return f"{self.survey} {self.get_village_display()} {self.category}: {self.count}"
